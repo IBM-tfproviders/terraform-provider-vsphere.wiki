@@ -1,6 +1,9 @@
-### VMware vSphere Provider
+## VMware vSphere Provider
 The VMware vSphere provider is same as Hashicorp's [Vmware vSphere provider](https://www.terraform.io/docs/providers/vsphere/index.html).
 
-This wiki captures additional resources which are added to the vSphere Provider.
+This wiki captures additional resources (or attributes to existing resources) which are added to the vSphere Provider.
 
-### Resources
+## Resources
+
+1. [Port Group to vSphere Distributed Switch](https://github.com/IBM-tfproviders/terraform-provider-vsphere/wiki/Resource-vsphere_vds_portgroup)
+2. [User permission](https://github.com/IBM-tfproviders/terraform-provider-vsphere/wiki/Resource-vsphere_vds_portgroup)
