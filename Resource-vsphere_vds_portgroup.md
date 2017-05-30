@@ -1,6 +1,4 @@
-***
-
-### vsphere_vds_portgroup Resource Definition
+## vsphere_vds_portgroup Resource Definition
 
 This resource can be used to add, update and delete Port Group resource to a given vDS.
 
@@ -18,9 +16,7 @@ This resource can be used to add, update and delete Port Group resource to a giv
         }
     }
 
-***
-
-### Defined attributes
+## Attribute Definition
 
 * **portgroup_name** - (Mandatory) Name of the Port Group which is created.
 * **vds_name** - (Mandatory) Name of a vSphere Distributed Switch.
@@ -35,13 +31,7 @@ The `vlan` block supports
 * **vlan_id** - (Optional) VLAN ID value. This attribute must be configured if `type` is `vlan`/`pvlan`.
 * **vlan_range** - (Optional) Range of VLAN IDs. This attribute must be configured when `type` is `trunking`.
 
-***
-
-### Computed attributes
-
-***
-
-### Example
+## Example
 
 A basic Port Group.
 
@@ -80,4 +70,3 @@ A Port Group supports VLAN trunking.
         }
     }
 
-***
