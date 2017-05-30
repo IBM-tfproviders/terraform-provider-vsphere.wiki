@@ -6,4 +6,4 @@ This wiki captures additional resources (or attributes to existing resources) wh
 ## Resources
 
 1. [Port Group to vSphere Distributed Switch](https://github.com/IBM-tfproviders/terraform-provider-vsphere/wiki/Resource-vsphere_vds_portgroup)
-2. [User permission](https://github.com/IBM-tfproviders/terraform-provider-vsphere/wiki/Resource-vsphere_vds_portgroup)
+2. [User permission](https://github.com/IBM-tfproviders/terraform-provider-vsphere/wiki/User-Permission)
