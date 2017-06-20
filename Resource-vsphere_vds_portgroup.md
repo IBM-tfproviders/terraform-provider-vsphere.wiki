@@ -66,7 +66,7 @@ A Port Group supports VLAN trunking.
         description = "Network supports VLAN range:1,10-30,40-50"
         vlan {
             type = "trunking"
-            vlan_id = "1,10-30,40-50"
+            vlan_range = "1,10-30,40-50"
         }
     }
 
