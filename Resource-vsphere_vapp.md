@@ -49,7 +49,7 @@ resource "vsphere_vapp" <"vApp resource name"> {
 * **datacenter** - (Optional) Name of the Datacenter in which to launch the vApp.
 * **cluster** - (Optional) Name of the Cluster in which to launch the vApp.
 * **folder** - (Optional) Name of the Folder under which vApp is created.
-* **datastore** - (Optional) Datastore for all the VMs disk. Currently, datastore cluster does not work.
+* **datastore** - (Optional) Datastore for all the VMs disk.
 * **resource_pool** - (Optional) Name of the Resource Pool in which to launch the vApp.
 * **parent_vapp** - (Optional) Name of the vApp under which new vApp is created.
 * **uuid** - (Computed) UUID of the newly created vApp.
