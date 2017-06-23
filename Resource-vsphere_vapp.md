@@ -39,7 +39,7 @@ resource "vsphere_vapp" <"vApp resource name"> {
 **Note**:
 1. In update operation, only entity addition / deletion is supported. Entity properties also can be updated.
 2. Update operation is not applicable for vApp entities which came via cloning.
-3. VMs which would be moved into vApp, if created using Terraform, should be created and managed by separate template and state files.
+3. Terraform created VMs that are to be moved into a vApp must be created and managed by separate templates and state files.
 4. VMs are moved out to their original folder/resource-pool while destroying vApp. However, if they come through cloning, all VMs are deleted along with the vApp.
 5. vApp to be cloned should be in powerOff state.
 
